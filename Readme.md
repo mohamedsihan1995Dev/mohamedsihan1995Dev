@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="profile-banner.png" alt="M Sihan — Software Design, Development, AI Solutions and Financial Market Technology" width="100%" />
-
+  
   <h1>Maharoof Mohamed Sihan</h1>
   <p><strong>Software Architecture &amp; Design | Full-Stack Developer | Applied AI, LLM &amp; DevOps</strong></p>
   <p>Design · Architect · Develop · Deploy · Maintain</p>
